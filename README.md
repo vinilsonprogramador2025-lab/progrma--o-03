@@ -13,13 +13,19 @@ Funcionalidades
 * Cálculo do valor total da compra.
 * Apresentação dos preços com duas casas decimais.
 * Atualização e controlo do stock disponível.
-*Tecnologias utilizadas
+  ## Tecnologias utilizadas
 
-* Linguagem C
-* Visual Studio Code
-* GCC
+- Linguagem C
 
-Como executar
+- Visual Studio Code
+
+- GCC
+
+## Bibliotecas utilizadas
+
+- stdio.h — utilizada para apresentar informações no ecrã através de printf() e receber dados através de scanf().
+
+## Como executar
 
 Compilar o programa:
 gcc loja_virtual.c -o loja_virtual.exe
