@@ -34,10 +34,14 @@ Executar:
 
 ./loja_virtual.exe
 
-Autor
+Contacto
 
-Vinilson Domingos Caetano
+Autor: Vinilson Domingos Caetano
 
-Estudante de Gestão de Sistemas de Computação.
+Email: vinilson.programador2025@gmail.com
+
+GitHub: vinilsonprogramador2025-lab
+
+Estudante de Gestão de Sistemas de Computação, interessado em programação e desenvolvimento de software.
 
 Projeto desenvolvido no âmbito da aprendizagem de programação em C.
